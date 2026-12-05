@@ -1,0 +1,8 @@
+pyspark==3.5.0
+pandas>=1.5,<2.3
+numpy>=1.24,<2
+pyarrow>=4,<13
+python-dotenv
+psycopg2-binary
+sqlalchemy
+matplotlib

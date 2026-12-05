@@ -1,0 +1,8 @@
+database:
+  host: localhost
+  user: admin
+  pass: 123
+
+app:
+  mode: production
+  debug: false
